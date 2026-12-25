@@ -71,6 +71,7 @@ XGBoost achieved the best multiclass performance among the evaluated models.
 
 ## Author
 
-Final Year Individual Project
+Yazhini Rajesh
+
 
 
